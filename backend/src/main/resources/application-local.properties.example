@@ -1,0 +1,6 @@
+# Copy this file to application-local.properties and fill in your local credentials
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+app.jwt.secret=YOUR_256_BIT_JWT_SECRET_KEY
+app.gemini.api.key=YOUR_GEMINI_API_KEY

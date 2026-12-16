@@ -1,0 +1,19 @@
+# Backend build artifacts
+backend/target/
+*.log
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+**/.vite/
+
+# Local secrets & environment files
+**/application-local.properties
+.env
+.env.local
+
+# IDE local files
+.idea/workspace.xml
+backend/.idea/workspace.xml
+.DS_Store
+Thumbs.db
